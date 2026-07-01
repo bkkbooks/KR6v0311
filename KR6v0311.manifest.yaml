@@ -1,0 +1,56 @@
+canonical_identifier: bkk:krp/KR6v0311/v1
+canonical_location: https://kanripo.org/bkk/KR6v0311/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 三寶經
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B07/B07n0012.xml
+    old_id: B07n0012
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0311_000.yaml, hash: 'sha256:97b59aeb0b22414aa4681d83713a5f230b9ac1fddd8cfe8265c0d0ee695b226d'}
+  - {seq: 1, filename: KR6v0311_001.yaml, hash: 'sha256:4a78450720f75ddc48ee8108ae3fcc0cde6d7b77cea46b6229295371550e498e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0311_001.markers.yaml, hash: 'sha256:f29f2df83e47d35b8294149f9de6f55be4dd7cc086669ca5e696b6faaea6bce7'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0311_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 1003
+  label: 三寶經
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0311_B_001-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 一、緣起
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0311_B_001-mulu-2
+    span:
+    - body
+    - 334
+    - 334
+  label: 二、正文
+  type: mulu
+  level: 1
+hash: sha256:8619bc8330fcbfca68b1be5b1a7406f021049e5b23aefcf759875b9b17d6e853
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: B
