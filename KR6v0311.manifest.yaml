@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0311/v1
 canonical_location: https://kanripo.org/bkk/KR6v0311/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 三寶經
   source:
@@ -14,10 +14,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6v0311_000.yaml, hash: 'sha256:97b59aeb0b22414aa4681d83713a5f230b9ac1fddd8cfe8265c0d0ee695b226d'}
-  - {seq: 1, filename: KR6v0311_001.yaml, hash: 'sha256:c87fa6bc5cfcc2114285719e2173b4f6a6c3b7504b09920ebe8853c6b611f108'}
+  - {seq: 1, filename: KR6v0311_001.yaml, hash: 'sha256:08c889a7bb60c096153822ed9d61183d6c4e45dc69f748d9289119f2b3667f22'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0311_000.markers.yaml, hash: 'sha256:89b39fb64cf0260f223b7cbdb84b876379505a93179359401e8b1d5705993412'}
-  - {seq: 1, role: markers, filename: assets/KR6v0311_001.markers.yaml, hash: 'sha256:3098eafa2d3259754c07f2bacfda826cd121c6bc8ece2a0a283036093e4245e2'}
+  - {seq: 1, role: markers, filename: assets/KR6v0311_001.markers.yaml, hash: 'sha256:1537a20d274333ae2c565384963bd0bb2bb2e732ca3d90c61f5d869dafc354d6'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,6 +49,9 @@ table_of_contents:
   label: 二、正文
   type: mulu
   level: 1
-hash: sha256:3b0e8ff6f208b25d12cb63166ffb256baaed69a8b59018af8a3d2ccd1a96fb6f
+hash: sha256:3b3f88e913e0e722f9768f7df33315d1f1c1579b599589b6e78e897f769a2e87
 editions:
 - short: B
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
